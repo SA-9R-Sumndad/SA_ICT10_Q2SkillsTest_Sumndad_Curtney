@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Club Information</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #d3e5f7;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f3f3; 
+            color: #4092e4; 
+            font-family: 'Courier New', Courier, monospace;
+        }
+        h1 {
+            color: #4092e4; 
+            text-align: center;
+            border-bottom: 2px solid #4092e4;
+            padding-bottom: 10px;
+        }
+        select, button {
+            padding: 10px;
+            margin: 10px 0;
+            width: 100%;
+            border: 1px solid #4092e4;
+            border-radius: 4px;
+            background-color: white;
+            color: #4092e4;
+        }
+        button {
+            background-color: #4092e4;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #4092e4; 
+        }
+        #club-info {
+            background-color: #fff0f0; 
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+            border-left: 4px solid #4092e4;
+            color: #4092e4;
+        }
+        label {
+            font-weight: bold;
+            color: #4092e4;
+        }
+        option {
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>School Club Information</h1>
+    
+    <label for="club-select">Select a club:</label>
+    <select id="club-select">
+        <option value="">-- Select a club --</option>
+        <option value="chess">Chess Club</option>
+        <option value="drama">Drama Club</option>
+        <option value="robotics">Robotics Club</option>
+        <option value="debate">Debate Club</option>
+        <option value="art">Art Club</option>
+        <option value="math">Math Club</option>
+        <option value="science">Science Club</option>
+        <option value="volleyball">Volleyball Club</option>
+        <option value="basketball">Basketball Club</option>
+        <option value="badminton">Badminton Club</option>
+    </select>
+    
+    <button id="show-info" py-click="show_club_info">Show Club Information</button>
+    
+    <pre id="club-info"></pre>
+    <script type="py" src="main.py"></script>
+</body>
+</html>
